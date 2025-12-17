@@ -1,0 +1,181 @@
+/* GLOBAL */
+* {
+  font-family: "Michroma", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --brown: rgb(221, 47, 47);
+  --dark-text: #222;
+  --light-bg: #f8f9fa;
+}
+
+/* NAVBAR */
+.navbar {
+  background: var(--light-bg);
+  z-index: 1030;
+  padding: 10px 0;
+}
+.navbar-brand {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--brown) !important;
+}
+.btn-danger {
+  background: var(--brown);
+  border: none;
+  color: #fff;
+  transition: 0.3s;
+}
+.btn-danger:hover {
+  background: #fff;
+  color: var(--brown);
+  border: 2px solid var(--brown);
+}
+.nav-link {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--dark-text) !important;
+}
+.navbar-nav .nav-link:hover {
+  color: var(--brown) !important;
+}
+
+/* CAROUSEL */
+.carousel img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+/* EVENTS SECTION */
+#work {
+  background: #fff;
+  padding: 60px 0;
+}
+#work h2 {
+  color: var(--brown);
+}
+.viewBTN {
+  border: 2px solid var(--brown);
+  color: var(--brown);
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  padding: 8px 18px;
+  transition: 0.3s ease;
+}
+.viewBTN:hover {
+  background: var(--brown);
+  color: #fff;
+}
+
+/* ABOUT SECTION */
+#about {
+  background-color: rgb(166, 164, 164);
+  padding: 60px 0;
+}
+
+#hr {
+  background: var(--brown);
+  height: 4px;
+  width: 80px;
+  margin: 12px 0;
+}
+.abtimg {
+  width: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+#work .card-img-top {
+  width: 100%;
+  height: 280px;  
+  object-fit: cover;
+}
+
+/* OPTIONAL: make height responsive on smaller screens */
+@media (max-width: 768px) {
+  #work .card-img-top {
+    height: 220px;
+  }
+}
+
+/* GALLERY GRID */
+#light {
+  padding: 60px 0;
+  background-size: cover;
+  background-position: center;
+}
+.gallery-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+
+/* TESTIMONIALS */
+#carcont {
+  padding: 60px 0;
+  background-size: cover;
+  background-position: center;
+}
+.testimonial-pic {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto;
+  border: 4px solid var(--brown);
+}
+#cardimage .card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  transition: 0.3s;
+}
+#cardimage .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* TEXT COLORS */
+h2, .card-title {
+  color: var(--brown);
+}
+p, .text-muted {
+  color: #444;
+}
+
+/* FOOTER */
+footer {
+  background: var(--dark-text);
+  color: #fff;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .carousel img {
+    height: 300px;
+  }
+  .gallery-img {
+    height: 200px;
+  }
+  .navbar-nav {
+    text-align: center;
+  }
+  #about {
+    text-align: center;
+  }
+  #about .abtimg {
+    margin-bottom: 20px;
+  }
+}
